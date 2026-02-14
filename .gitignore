@@ -20,3 +20,20 @@ dist/
 # Python virtual env
 venv/
 .venv/
+
+# training outputs / checkpoints / logs
+output*/
+outputs*/
+runs/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.out
+
+# large downloaded weights
+*.tar
+*.tar.gz
+*.zip
