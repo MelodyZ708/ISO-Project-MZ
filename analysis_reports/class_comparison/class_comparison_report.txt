@@ -1,0 +1,402 @@
+====================================================================================================
+CLASS COMPARISON: DATASET vs CLASSIFICATION REPORT
+====================================================================================================
+
+SUMMARY:
+  Classes in dataset: 117
+  Classes in report: 108
+  Classes in both: 38
+  Classes in report but NOT in dataset: 70
+  Classes in dataset but NOT in report: 79
+
+====================================================================================================
+⚠️  CLASSES IN REPORT BUT NOT IN DATASET (These will have 0 samples):
+====================================================================================================
+  - bladder
+  - blood_vessel
+  - bone
+  - brain_ventricles
+  - cerebellum
+  - cerebral_white_matter
+  - diaphragm
+  - external_carotid_artery_left
+  - external_carotid_artery_right
+  - fallopian_tube_left
+  - fallopian_tube_right
+  - heart_atrium_left
+  - heart_atrium_right
+  - heart_myocardium
+  - heart_ventricle_left
+  - heart_ventricle_right
+  - ileum
+  - iliacus_left
+  - iliacus_right
+  - internal_carotid_artery_left
+  - internal_carotid_artery_right
+  - internal_jugular_vein_left
+  - internal_jugular_vein_right
+  - lung_left
+  - lung_right
+  - macro avg
+  - micro avg
+  - psoas_major_left
+  - psoas_major_right
+  - quadratus_lumborum_left
+  - quadratus_lumborum_right
+  - radius_left
+  - radius_right
+  - rectum
+  - rectus_abdominis_left
+  - rectus_abdominis_right
+  - ribs_left
+  - ribs_right
+  - samples avg
+  - sartorius_left
+  - sartorius_right
+  - semitendinosus_left
+  - semitendinosus_right
+  - sternocleidomastoid_left
+  - sternocleidomastoid_right
+  - subcutaneous_fat
+  - ulna_left
+  - ulna_right
+  - ureter_left
+  - ureter_right
+  - uterus
+  - vertebra_L1
+  - vertebra_L2
+  - vertebra_L3
+  - vertebra_L4
+  - vertebra_L5
+  - vertebra_S1
+  - vertebra_T1
+  - vertebra_T10
+  - vertebra_T11
+  - vertebra_T12
+  - vertebra_T2
+  - vertebra_T3
+  - vertebra_T4
+  - vertebra_T5
+  - vertebra_T6
+  - vertebra_T7
+  - vertebra_T8
+  - vertebra_T9
+  - weighted avg
+
+====================================================================================================
+⚠️  CLASSES IN DATASET BUT NOT IN REPORT:
+====================================================================================================
+  - atrial_appendage_left: 10485 samples
+  - autochthon_left: 219903 samples
+  - autochthon_right: 220437 samples
+  - brachiocephalic_trunk: 14653 samples
+  - brachiocephalic_vein_left: 22094 samples
+  - brachiocephalic_vein_right: 17090 samples
+  - hip_left: 78985 samples
+  - hip_right: 77803 samples
+  - iliac_artery_left: 63501 samples
+  - iliac_artery_right: 64568 samples
+  - iliac_vena_left: 59663 samples
+  - iliac_vena_right: 60151 samples
+  - iliopsoas_left: 117010 samples
+  - iliopsoas_right: 117780 samples
+  - kidney_cyst_left: 1058 samples
+  - kidney_cyst_right: 745 samples
+  - lung_lower_lobe_left: 97295 samples
+  - lung_lower_lobe_right: 89933 samples
+  - lung_middle_lobe_right: 50560 samples
+  - lung_upper_lobe_left: 105163 samples
+  - lung_upper_lobe_right: 65503 samples
+  - pulmonary_vein: 27653 samples
+  - rib_left_1: 28742 samples
+  - rib_left_10: 60732 samples
+  - rib_left_11: 50870 samples
+  - rib_left_12: 26307 samples
+  - rib_left_2: 34120 samples
+  - rib_left_3: 40067 samples
+  - rib_left_4: 46277 samples
+  - rib_left_5: 52028 samples
+  - rib_left_6: 58546 samples
+  - rib_left_7: 64450 samples
+  - rib_left_8: 67556 samples
+  - rib_left_9: 64611 samples
+  - rib_right_1: 28635 samples
+  - rib_right_10: 60435 samples
+  - rib_right_11: 50949 samples
+  - rib_right_12: 26877 samples
+  - rib_right_2: 33245 samples
+  - rib_right_3: 38274 samples
+  - rib_right_4: 43401 samples
+  - rib_right_5: 48556 samples
+  - rib_right_6: 55069 samples
+  - rib_right_7: 62335 samples
+  - rib_right_8: 65948 samples
+  - rib_right_9: 63399 samples
+  - scapula_left: 71320 samples
+  - scapula_right: 70173 samples
+  - skull: 25614 samples
+  - subclavian_artery_left: 23687 samples
+  - subclavian_artery_right: 16646 samples
+  - superior_vena_cava: 36001 samples
+  - thyroid_gland: 18367 samples
+  - urinary_bladder: 20536 samples
+  - vertebrae_C1: 3632 samples
+  - vertebrae_C2: 5876 samples
+  - vertebrae_C3: 3697 samples
+  - vertebrae_C4: 4030 samples
+  - vertebrae_C5: 4679 samples
+  - vertebrae_C6: 6508 samples
+  - vertebrae_C7: 11011 samples
+  - vertebrae_L1: 24643 samples
+  - vertebrae_L2: 22591 samples
+  - vertebrae_L3: 20682 samples
+  - vertebrae_L4: 18963 samples
+  - vertebrae_L5: 19327 samples
+  - vertebrae_S1: 17991 samples
+  - vertebrae_T1: 16057 samples
+  - vertebrae_T10: 25947 samples
+  - vertebrae_T11: 25458 samples
+  - vertebrae_T12: 25810 samples
+  - vertebrae_T2: 18923 samples
+  - vertebrae_T3: 18835 samples
+  - vertebrae_T4: 18692 samples
+  - vertebrae_T5: 19739 samples
+  - vertebrae_T6: 21002 samples
+  - vertebrae_T7: 23291 samples
+  - vertebrae_T8: 24554 samples
+  - vertebrae_T9: 25864 samples
+
+====================================================================================================
+ALL CLASSES IN DATASET (sorted by frequency):
+====================================================================================================
+  [✓] spinal_cord                                226332 samples
+  [✗] autochthon_right                           220437 samples
+  [✗] autochthon_left                            219903 samples
+  [✓] aorta                                      160532 samples
+  [✓] colon                                      128594 samples
+  [✓] costal_cartilages                          121614 samples
+  [✗] iliopsoas_right                            117780 samples
+  [✗] iliopsoas_left                             117010 samples
+  [✓] esophagus                                  110473 samples
+  [✗] lung_upper_lobe_left                       105163 samples
+  [✓] inferior_vena_cava                         104356 samples
+  [✗] lung_lower_lobe_left                        97295 samples
+  [✓] small_bowel                                 91711 samples
+  [✗] lung_lower_lobe_right                       89933 samples
+  [✓] liver                                       81013 samples
+  [✗] hip_left                                    78985 samples
+  [✗] hip_right                                   77803 samples
+  [✓] sternum                                     74708 samples
+  [✗] scapula_left                                71320 samples
+  [✓] gluteus_maximus_right                       70445 samples
+  [✗] scapula_right                               70173 samples
+  [✓] gluteus_maximus_left                        70100 samples
+  [✗] rib_left_8                                  67556 samples
+  [✗] rib_right_8                                 65948 samples
+  [✗] lung_upper_lobe_right                       65503 samples
+  [✗] rib_left_9                                  64611 samples
+  [✗] iliac_artery_right                          64568 samples
+  [✗] rib_left_7                                  64450 samples
+  [✗] iliac_artery_left                           63501 samples
+  [✗] rib_right_9                                 63399 samples
+  [✓] heart                                       63027 samples
+  [✗] rib_right_7                                 62335 samples
+  [✗] rib_left_10                                 60732 samples
+  [✗] rib_right_10                                60435 samples
+  [✗] iliac_vena_right                            60151 samples
+  [✗] iliac_vena_left                             59663 samples
+  [✗] rib_left_6                                  58546 samples
+  [✓] trachea                                     55983 samples
+  [✗] rib_right_6                                 55069 samples
+  [✓] gluteus_medius_right                        53320 samples
+  [✓] stomach                                     52766 samples
+  [✓] sacrum                                      52073 samples
+  [✗] rib_left_5                                  52028 samples
+  [✗] rib_right_11                                50949 samples
+  [✗] rib_left_11                                 50870 samples
+  [✗] lung_middle_lobe_right                      50560 samples
+  [✓] gluteus_medius_left                         49042 samples
+  [✗] rib_right_5                                 48556 samples
+  [✓] spleen                                      46633 samples
+  [✗] rib_left_4                                  46277 samples
+  [✓] femur_left                                  44437 samples
+  [✓] kidney_left                                 43597 samples
+  [✗] rib_right_4                                 43401 samples
+  [✓] kidney_right                                42235 samples
+  [✓] femur_right                                 42084 samples
+  [✗] rib_left_3                                  40067 samples
+  [✓] common_carotid_artery_left                  39859 samples
+  [✗] rib_right_3                                 38274 samples
+  [✓] pancreas                                    36427 samples
+  [✓] duodenum                                    36130 samples
+  [✗] superior_vena_cava                          36001 samples
+  [✗] rib_left_2                                  34120 samples
+  [✓] gluteus_minimus_right                       33470 samples
+  [✗] rib_right_2                                 33245 samples
+  [✓] gluteus_minimus_left                        29846 samples
+  [✓] clavicula_left                              29109 samples
+  [✓] clavicula_right                             29103 samples
+  [✗] rib_left_1                                  28742 samples
+  [✗] rib_right_1                                 28635 samples
+  [✗] pulmonary_vein                              27653 samples
+  [✓] common_carotid_artery_right                 27237 samples
+  [✗] rib_right_12                                26877 samples
+  [✓] portal_vein_and_splenic_vein                26730 samples
+  [✗] rib_left_12                                 26307 samples
+  [✗] vertebrae_T10                               25947 samples
+  [✗] vertebrae_T9                                25864 samples
+  [✗] vertebrae_T12                               25810 samples
+  [✗] skull                                       25614 samples
+  [✗] vertebrae_T11                               25458 samples
+  [✗] vertebrae_L1                                24643 samples
+  [✗] vertebrae_T8                                24554 samples
+  [✓] humerus_left                                24524 samples
+  [✓] humerus_right                               24520 samples
+  [✗] subclavian_artery_left                      23687 samples
+  [✗] vertebrae_T7                                23291 samples
+  [✗] vertebrae_L2                                22591 samples
+  [✗] brachiocephalic_vein_left                   22094 samples
+  [✗] vertebrae_T6                                21002 samples
+  [✗] vertebrae_L3                                20682 samples
+  [✗] urinary_bladder                             20536 samples
+  [✗] vertebrae_T5                                19739 samples
+  [✗] vertebrae_L5                                19327 samples
+  [✗] vertebrae_L4                                18963 samples
+  [✗] vertebrae_T2                                18923 samples
+  [✗] vertebrae_T3                                18835 samples
+  [✗] vertebrae_T4                                18692 samples
+  [✗] thyroid_gland                               18367 samples
+  [✗] vertebrae_S1                                17991 samples
+  [✓] adrenal_gland_left                          17709 samples
+  [✗] brachiocephalic_vein_right                  17090 samples
+  [✗] subclavian_artery_right                     16646 samples
+  [✓] adrenal_gland_right                         16535 samples
+  [✗] vertebrae_T1                                16057 samples
+  [✓] gallbladder                                 15630 samples
+  [✗] brachiocephalic_trunk                       14653 samples
+  [✓] brain                                       13945 samples
+  [✗] vertebrae_C7                                11011 samples
+  [✗] atrial_appendage_left                       10485 samples
+  [✓] prostate                                     6700 samples
+  [✗] vertebrae_C6                                 6508 samples
+  [✗] vertebrae_C2                                 5876 samples
+  [✗] vertebrae_C5                                 4679 samples
+  [✗] vertebrae_C4                                 4030 samples
+  [✗] vertebrae_C3                                 3697 samples
+  [✗] vertebrae_C1                                 3632 samples
+  [✗] kidney_cyst_left                             1058 samples
+  [✗] kidney_cyst_right                             745 samples
+
+====================================================================================================
+ALL CLASSES IN CLASSIFICATION REPORT (sorted by F1-score):
+====================================================================================================
+  [✓] spinal_cord                              F1: 0.9858 | Support:  16720
+  [✓] aorta                                    F1: 0.9652 | Support:  11819
+  [✓] brain                                    F1: 0.9616 | Support:   1380
+  [✓] gluteus_maximus_right                    F1: 0.9600 | Support:   6979
+  [✓] gluteus_maximus_left                     F1: 0.9584 | Support:   6869
+  [✓] femur_right                              F1: 0.9555 | Support:   4287
+  [✓] esophagus                                F1: 0.9541 | Support:   6779
+  [✓] femur_left                               F1: 0.9533 | Support:   4588
+  [✓] gluteus_medius_left                      F1: 0.9508 | Support:   4663
+  [✓] gluteus_medius_right                     F1: 0.9459 | Support:   5117
+  [✓] inferior_vena_cava                       F1: 0.9380 | Support:   8579
+  [✓] sacrum                                   F1: 0.9338 | Support:   5028
+  [✓] gluteus_minimus_right                    F1: 0.9328 | Support:   3193
+  [✓] colon                                    F1: 0.9320 | Support:  11840
+  [✓] trachea                                  F1: 0.9231 | Support:   2997
+  [✓] gluteus_minimus_left                     F1: 0.9206 | Support:   2879
+  [✓] heart                                    F1: 0.9204 | Support:   4179
+  [✓] small_bowel                              F1: 0.9196 | Support:   8413
+  [✗] weighted avg                             F1: 0.9183 | Support: 177214
+  [✓] common_carotid_artery_left               F1: 0.9178 | Support:   2286
+  [✗] micro avg                                F1: 0.9174 | Support: 177214
+  [✓] clavicula_left                           F1: 0.9167 | Support:   1638
+  [✓] liver                                    F1: 0.9141 | Support:   6703
+  [✗] samples avg                              F1: 0.9134 | Support: 177214
+  [✓] sternum                                  F1: 0.9096 | Support:   4640
+  [✓] clavicula_right                          F1: 0.9020 | Support:   1670
+  [✓] costal_cartilages                        F1: 0.8998 | Support:   8612
+  [✓] spleen                                   F1: 0.8931 | Support:   4100
+  [✓] humerus_left                             F1: 0.8760 | Support:   2144
+  [✓] common_carotid_artery_right              F1: 0.8691 | Support:   1604
+  [✓] kidney_left                              F1: 0.8621 | Support:   3979
+  [✓] stomach                                  F1: 0.8598 | Support:   4330
+  [✓] humerus_right                            F1: 0.8421 | Support:   1934
+  [✓] kidney_right                             F1: 0.8360 | Support:   3804
+  [✓] duodenum                                 F1: 0.8203 | Support:   3257
+  [✓] pancreas                                 F1: 0.7914 | Support:   3132
+  [✓] portal_vein_and_splenic_vein             F1: 0.7872 | Support:   2242
+  [✓] adrenal_gland_right                      F1: 0.7373 | Support:   1334
+  [✓] adrenal_gland_left                       F1: 0.7036 | Support:   1509
+  [✓] prostate                                 F1: 0.6959 | Support:    642
+  [✓] gallbladder                              F1: 0.5608 | Support:   1345
+  [✗] macro avg                                F1: 0.3231 | Support: 177214
+  [✗] heart_atrium_left                        F1: 0.0000 | Support:      0
+  [✗] heart_atrium_right                       F1: 0.0000 | Support:      0
+  [✗] heart_myocardium                         F1: 0.0000 | Support:      0
+  [✗] heart_ventricle_left                     F1: 0.0000 | Support:      0
+  [✗] heart_ventricle_right                    F1: 0.0000 | Support:      0
+  [✗] ileum                                    F1: 0.0000 | Support:      0
+  [✗] lung_left                                F1: 0.0000 | Support:      0
+  [✗] lung_right                               F1: 0.0000 | Support:      0
+  [✗] radius_left                              F1: 0.0000 | Support:      0
+  [✗] radius_right                             F1: 0.0000 | Support:      0
+  [✗] rectum                                   F1: 0.0000 | Support:      0
+  [✗] ribs_left                                F1: 0.0000 | Support:      0
+  [✗] ribs_right                               F1: 0.0000 | Support:      0
+  [✗] ulna_left                                F1: 0.0000 | Support:      0
+  [✗] ulna_right                               F1: 0.0000 | Support:      0
+  [✗] ureter_left                              F1: 0.0000 | Support:      0
+  [✗] ureter_right                             F1: 0.0000 | Support:      0
+  [✗] uterus                                   F1: 0.0000 | Support:      0
+  [✗] vertebra_L1                              F1: 0.0000 | Support:      0
+  [✗] vertebra_L2                              F1: 0.0000 | Support:      0
+  [✗] vertebra_L3                              F1: 0.0000 | Support:      0
+  [✗] vertebra_L4                              F1: 0.0000 | Support:      0
+  [✗] vertebra_L5                              F1: 0.0000 | Support:      0
+  [✗] vertebra_S1                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T1                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T2                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T3                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T4                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T5                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T6                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T7                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T8                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T9                              F1: 0.0000 | Support:      0
+  [✗] vertebra_T10                             F1: 0.0000 | Support:      0
+  [✗] vertebra_T11                             F1: 0.0000 | Support:      0
+  [✗] vertebra_T12                             F1: 0.0000 | Support:      0
+  [✗] bladder                                  F1: 0.0000 | Support:      0
+  [✗] blood_vessel                             F1: 0.0000 | Support:      0
+  [✗] bone                                     F1: 0.0000 | Support:      0
+  [✗] brain_ventricles                         F1: 0.0000 | Support:      0
+  [✗] cerebellum                               F1: 0.0000 | Support:      0
+  [✗] cerebral_white_matter                    F1: 0.0000 | Support:      0
+  [✗] diaphragm                                F1: 0.0000 | Support:      0
+  [✗] external_carotid_artery_left             F1: 0.0000 | Support:      0
+  [✗] external_carotid_artery_right            F1: 0.0000 | Support:      0
+  [✗] fallopian_tube_left                      F1: 0.0000 | Support:      0
+  [✗] fallopian_tube_right                     F1: 0.0000 | Support:      0
+  [✗] internal_carotid_artery_left             F1: 0.0000 | Support:      0
+  [✗] internal_carotid_artery_right            F1: 0.0000 | Support:      0
+  [✗] internal_jugular_vein_left               F1: 0.0000 | Support:      0
+  [✗] internal_jugular_vein_right              F1: 0.0000 | Support:      0
+  [✗] iliacus_left                             F1: 0.0000 | Support:      0
+  [✗] iliacus_right                            F1: 0.0000 | Support:      0
+  [✗] psoas_major_left                         F1: 0.0000 | Support:      0
+  [✗] psoas_major_right                        F1: 0.0000 | Support:      0
+  [✗] quadratus_lumborum_left                  F1: 0.0000 | Support:      0
+  [✗] quadratus_lumborum_right                 F1: 0.0000 | Support:      0
+  [✗] rectus_abdominis_left                    F1: 0.0000 | Support:      0
+  [✗] rectus_abdominis_right                   F1: 0.0000 | Support:      0
+  [✗] sartorius_left                           F1: 0.0000 | Support:      0
+  [✗] sartorius_right                          F1: 0.0000 | Support:      0
+  [✗] semitendinosus_left                      F1: 0.0000 | Support:      0
+  [✗] semitendinosus_right                     F1: 0.0000 | Support:      0
+  [✗] sternocleidomastoid_left                 F1: 0.0000 | Support:      0
+  [✗] sternocleidomastoid_right                F1: 0.0000 | Support:      0
+  [✗] subcutaneous_fat                         F1: 0.0000 | Support:      0
+
+====================================================================================================

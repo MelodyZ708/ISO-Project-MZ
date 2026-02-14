@@ -1,0 +1,35 @@
+================================================================================
+CLASS DISTRIBUTION ANALYSIS: vertebra_T9
+================================================================================
+
+DISTRIBUTION ACROSS SPLITS:
+Split      Slices          Cases           Avg per Case   
+-------------------------------------------------------
+train      0               0               0.00           
+val        0               0               0.00           
+test       0               0               0.00           
+-------------------------------------------------------
+TOTAL      0               0              
+
+DIAGNOSIS:
+
+  ⚠️  CRITICAL: Class 'vertebra_T9' is MISSING from test set!
+      Test set has 0 samples of this class.
+
+  Train set has 0 samples
+  Val set has 0 samples
+
+  This class is COMPLETELY ABSENT from the dataset!
+  It may be a label error or the class doesn't exist in this data.
+
+================================================================================
+SAMPLE INSTANCES:
+================================================================================
+
+TRAIN: No samples
+
+VAL: No samples
+
+TEST: No samples
+
+================================================================================

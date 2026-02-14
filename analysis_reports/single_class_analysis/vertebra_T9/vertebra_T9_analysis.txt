@@ -1,0 +1,25 @@
+================================================================================
+SINGLE CLASS ANALYSIS: vertebra_T9
+================================================================================
+
+CONFUSION MATRIX BREAKDOWN:
+  True Positives (TP):         0
+  False Positives (FP):        0
+  False Negatives (FN):        0
+  True Negatives (TN):     25006
+  Total Samples:           25006
+
+CALCULATED METRICS:
+  Precision: 0.0000
+  Recall:    0.0000
+  F1-Score:  0.0000
+
+PREDICTION SCORE STATISTICS:
+  Mean score (all):     0.0000
+  Std dev (all):        0.0000
+  Mean score (TN):      0.0000
+
+DIAGNOSIS:
+  ✓ Class not present in test set or all correctly predicted as negative
+
+================================================================================

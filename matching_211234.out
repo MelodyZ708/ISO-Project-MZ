@@ -1,0 +1,9 @@
+Loading environment...
+Running Dense + Sparse Matching script...
+DINOv3 location set to .
+🔹 Loading DINOv3 model from local repo...
+Traceback (most recent call last):
+  File "/vol/bitbucket/mz325/projects/dinov3-main/dense_sparse_matching.py", line 75, in <module>
+    assert os.path.exists(checkpoint_path), f"Checkpoint missing: {checkpoint_path}"
+AssertionError: Checkpoint missing: dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth
+Done.

@@ -1,0 +1,49 @@
+{
+  "overall": {
+    "total_cases": 1228,
+    "total_slices": 313508,
+    "unique_location_patterns": 3,
+    "location_classes": 3
+  },
+  "split_stats": {
+    "train": {
+      "cases": 1082,
+      "slices": 274457,
+      "avg_slices_per_case": 253.65711645101663,
+      "percentage_slices": 87.54385852992587
+    },
+    "val": {
+      "cases": 57,
+      "slices": 14045,
+      "avg_slices_per_case": 246.40350877192984,
+      "percentage_slices": 4.479949474973526
+    },
+    "test": {
+      "cases": 89,
+      "slices": 25006,
+      "avg_slices_per_case": 280.96629213483146,
+      "percentage_slices": 7.976191995100604
+    }
+  },
+  "location_distribution": {
+    "Inferior": {
+      "count": 104489,
+      "percentage": 33.32897406126797
+    },
+    "Middle": {
+      "count": 105610,
+      "percentage": 33.68654069433635
+    },
+    "Superior": {
+      "count": 103409,
+      "percentage": 32.98448524439568
+    }
+  },
+  "class_balance": {
+    "max_count": 105610,
+    "min_count": 103409,
+    "imbalance_ratio": 1.0212844143159687,
+    "mean_count": 104502.66666666667,
+    "std_count": 898.6064519886087
+  }
+}

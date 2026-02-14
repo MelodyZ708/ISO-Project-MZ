@@ -1,0 +1,24 @@
+
+====================================================================
+FINAL REPORT CARD - DINOv3 ORGAN_RECOGNITION ANALYSIS
+====================================================================
+
+Model: /vol/bitbucket/mz325/projects/dinov3-main/output_linear_probe_117classes/best_head_by_macro_f1.pth
+Task:  organ_recognition
+
+--------------------------------------------------------------------
+PERFORMANCE ON **TEST SET**
+--------------------------------------------------------------------
+- Macro Average F1-Score (unweighted):     0.1983
+- Weighted Average F1-Score (by support):  0.3126
+
+--------------------------------------------------------------------
+BEST PERFORMANCE ON **VALIDATION SET** (during training)
+--------------------------------------------------------------------
+(This is the metric used to select the best model checkpoint)
+
+- Achieved at Epoch:          86
+- Validation F1 (Macro):      0.4663
+- Validation F1 (Micro):      0.5386
+
+====================================================================

@@ -1,0 +1,18 @@
+{
+  "class_name": "vertebra_T9",
+  "train": {
+    "slices": 0,
+    "cases": 0
+  },
+  "val": {
+    "slices": 0,
+    "cases": 0
+  },
+  "test": {
+    "slices": 0,
+    "cases": 0
+  },
+  "total_slices": 0,
+  "total_cases": 0,
+  "status": "MISSING_FROM_TEST"
+}

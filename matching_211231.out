@@ -1,0 +1,20 @@
+Loading environment...
+Running Dense + Sparse Matching script...
+DINOv3 location set to .
+🔹 Loading DINOv3 model...
+✅ DINOv3 model loaded.
+🔹 Downloading images...
+✅ Images loaded.
+🔹 Extracting patch features ...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:02<00:02,  2.87s/it]100%|██████████| 2/2 [00:03<00:00,  1.46s/it]100%|██████████| 2/2 [00:03<00:00,  1.68s/it]
+✅ Features extracted.
+🔹 Computing dense matching...
+Traceback (most recent call last):
+  File "/vol/bitbucket/mz325/projects/dinov3-main/dense_sparse_matching.py", line 126, in <module>
+    heatmap = torch.einsum(
+              ^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/site-packages/torch/functional.py", line 373, in einsum
+    return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: einsum(): the number of subscripts in the equation (3) does not match the number of dimensions (2) for operand 1 and no ellipsis was given
+Done.

@@ -1,0 +1,19 @@
+Loading environment...
+Running Dense + Sparse Matching script...
+DINOv3 location set to .
+🔹 Loading DINOv3 model from local repo...
+Downloading: "file:///vol/bitbucket/mz325/torch_cache/hub/checkpoints/dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth" to /homes/mz325/.cache/torch/hub/checkpoints/dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth
+  0%|          | 0.00/1.13G [00:00<?, ?B/s]  6%|▋         | 73.1M/1.13G [00:00<00:01, 756MB/s] 13%|█▎        | 146M/1.13G [00:00<00:01, 761MB/s]  19%|█▉        | 220M/1.13G [00:00<00:01, 767MB/s] 25%|██▌       | 293M/1.13G [00:00<00:01, 765MB/s] 32%|███▏      | 367M/1.13G [00:00<00:01, 766MB/s] 38%|███▊      | 440M/1.13G [00:00<00:00, 758MB/s] 44%|████▍     | 512M/1.13G [00:00<00:00, 742MB/s] 50%|█████     | 583M/1.13G [00:00<00:00, 723MB/s] 57%|█████▋    | 654M/1.13G [00:00<00:00, 729MB/s] 63%|██████▎   | 727M/1.13G [00:01<00:00, 737MB/s] 69%|██████▉   | 801M/1.13G [00:01<00:00, 747MB/s] 76%|███████▌  | 875M/1.13G [00:01<00:00, 753MB/s] 82%|████████▏ | 949M/1.13G [00:01<00:00, 758MB/s] 88%|████████▊ | 1.00G/1.13G [00:01<00:00, 758MB/s] 95%|█████████▍| 1.07G/1.13G [00:01<00:00, 761MB/s]100%|██████████| 1.13G/1.13G [00:01<00:00, 753MB/s]
+✅ Model loaded from local checkpoint.
+🔹 Loading example images...
+✅ Images loaded.
+🔹 Extracting features...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:01<00:01,  1.53s/it]100%|██████████| 2/2 [00:02<00:00,  1.05s/it]100%|██████████| 2/2 [00:02<00:00,  1.12s/it]
+✅ Feature extraction complete.
+🔹 Computing dense correspondences...
+✅ Dense matching computed.
+🔹 Running PCA coloring...
+✅ PCA visualization ready.
+✅ Sparse matching saved.
+🎉 Done.
+Done.

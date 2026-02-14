@@ -1,0 +1,45 @@
+Loading environment...
+Running Dense + Sparse Matching script...
+DINOv3 location set to .
+🔹 Loading DINOv3 model...
+Downloading: "https://dl.fbaipublicfiles.com/dinov3/dinov3_vitl16/dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth" to /homes/mz325/.cache/torch/hub/checkpoints/dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth
+Traceback (most recent call last):
+  File "/vol/bitbucket/mz325/projects/dinov3-main/dense_sparse_matching.py", line 70, in <module>
+    model = torch.hub.load(".", MODEL_NAME, source="local")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/site-packages/torch/hub.py", line 652, in load
+    model = _load_local(repo_or_dir, model, *args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/site-packages/torch/hub.py", line 685, in _load_local
+    model = entry(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/projects/dinov3-main/dinov3/hub/backbones.py", line 344, in dinov3_vitl16
+    return _make_dinov3_vit(
+           ^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/projects/dinov3-main/dinov3/hub/backbones.py", line 140, in _make_dinov3_vit
+    state_dict = torch.hub.load_state_dict_from_url(url, map_location="cpu", check_hash=check_hash)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/site-packages/torch/hub.py", line 876, in load_state_dict_from_url
+    download_url_to_file(url, cached_file, hash_prefix, progress=progress)
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/site-packages/torch/hub.py", line 717, in download_url_to_file
+    u = urlopen(req)
+        ^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/vol/bitbucket/mz325/mamba/envs/dinov3/lib/python3.11/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden
+Done.

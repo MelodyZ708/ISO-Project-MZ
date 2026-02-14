@@ -1,0 +1,11 @@
+FINAL PERFORMANCE REPORT CARD: organ_recognition
+=========================================
+
+TEST SET METRICS:
+  - Weighted Accuracy: 0.9651
+  - Macro F1 Score:    0.8426
+  - Micro F1 Score:    0.9018
+
+TRAINING BEST EPOCH:
+  - Best Val F1 (Macro): 0.8371
+  - Best Epoch:          20

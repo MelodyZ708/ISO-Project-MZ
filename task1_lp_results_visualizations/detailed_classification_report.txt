@@ -1,0 +1,268 @@
+
+================================================================================
+DETAILED CLASSIFICATION REPORT - DINOv3 Organ Recognition
+================================================================================
+
+BEST VALIDATION METRICS (from training log):
+---------------------------------------------
+- Best Model saved at Epoch: 86
+- F1 (Macro):              0.4663
+- F1 (Micro):              0.5386
+- Precision (Macro):       0.3600
+- Recall (Macro):          0.7826
+- Validation Loss:         0.7902
+
+================================================================================
+PER-CLASS PERFORMANCE ON TEST SET (sorted by F1-Score)
+================================================================================
+
+Rank   Class Name                          F1-Score     Precision    Recall       Support    (Test Set)
+--------------------------------------------------------------------------------
+1      autochthon_right                    0.7237       0.7253       0.7222       16729     
+       └─ Samples (Train/Val/Test): 193482 / 10226 / 16729
+2      autochthon_left                     0.7150       0.7223       0.7079       16677     
+       └─ Samples (Train/Val/Test): 193007 / 10219 / 16677
+3      aorta                               0.6924       0.5588       0.9100       11819     
+       └─ Samples (Train/Val/Test): 141138 / 7575 / 11819
+4      colon                               0.6750       0.5176       0.9700       11840     
+       └─ Samples (Train/Val/Test): 111453 / 5301 / 11840
+5      iliopsoas_left                      0.6549       0.5879       0.7391       11049     
+       └─ Samples (Train/Val/Test): 101418 / 4543 / 11049
+6      iliopsoas_right                     0.6530       0.4988       0.9453       11142     
+       └─ Samples (Train/Val/Test): 101847 / 4791 / 11142
+7      costal_cartilages                   0.5494       0.3842       0.9639       8612      
+       └─ Samples (Train/Val/Test): 107149 / 5853 / 8612
+8      small_bowel                         0.4910       0.4893       0.4928       8413      
+       └─ Samples (Train/Val/Test): 79905 / 3393 / 8413
+9      hip_left                            0.4666       0.3044       0.9984       7505      
+       └─ Samples (Train/Val/Test): 68357 / 3123 / 7505
+10     esophagus                           0.4652       0.3362       0.7547       6779      
+       └─ Samples (Train/Val/Test): 97918 / 5776 / 6779
+11     hip_right                           0.4577       0.2967       1.0000       7408      
+       └─ Samples (Train/Val/Test): 67301 / 3094 / 7408
+12     gluteus_maximus_right               0.4364       0.2791       1.0000       6979      
+       └─ Samples (Train/Val/Test): 60631 / 2835 / 6979
+13     gluteus_maximus_left                0.4310       0.2747       1.0000       6869      
+       └─ Samples (Train/Val/Test): 60436 / 2795 / 6869
+14     liver                               0.4288       0.3123       0.6837       6703      
+       └─ Samples (Train/Val/Test): 70785 / 3525 / 6703
+15     iliac_artery_right                  0.4285       0.2747       0.9738       6306      
+       └─ Samples (Train/Val/Test): 55685 / 2577 / 6306
+16     lung_upper_lobe_left                0.4258       0.2710       0.9926       6525      
+       └─ Samples (Train/Val/Test): 93328 / 5310 / 6525
+17     lung_lower_lobe_left                0.4080       0.2719       0.8174       6439      
+       └─ Samples (Train/Val/Test): 85781 / 5075 / 6439
+18     iliac_artery_left                   0.4010       0.3029       0.5933       6194      
+       └─ Samples (Train/Val/Test): 54784 / 2523 / 6194
+19     skull                               0.3990       0.8936       0.2569       2223      
+       └─ Samples (Train/Val/Test): 22217 / 1174 / 2223
+20     iliac_vena_left                     0.3906       0.2968       0.5713       5836      
+       └─ Samples (Train/Val/Test): 51451 / 2376 / 5836
+21     sternum                             0.3860       0.2611       0.7397       4640      
+       └─ Samples (Train/Val/Test): 66234 / 3834 / 4640
+22     iliac_vena_right                    0.3809       0.2353       0.9993       5817      
+       └─ Samples (Train/Val/Test): 51950 / 2384 / 5817
+23     brain                               0.3577       0.4851       0.2833       1380      
+       └─ Samples (Train/Val/Test): 11855 / 710 / 1380
+24     lung_lower_lobe_right               0.3472       0.2653       0.5020       5982      
+       └─ Samples (Train/Val/Test): 79259 / 4692 / 5982
+25     gluteus_medius_right                0.3398       0.2046       1.0000       5117      
+       └─ Samples (Train/Val/Test): 46039 / 2164 / 5117
+26     sacrum                              0.3349       0.2011       1.0000       5028      
+       └─ Samples (Train/Val/Test): 45003 / 2042 / 5028
+27     stomach                             0.3298       0.1997       0.9457       4330      
+       └─ Samples (Train/Val/Test): 46095 / 2341 / 4330
+28     rib_right_11                        0.3270       0.2010       0.8772       4299      
+       └─ Samples (Train/Val/Test): 44350 / 2300 / 4299
+29     gluteus_medius_left                 0.3206       0.1913       0.9893       4663      
+       └─ Samples (Train/Val/Test): 42449 / 1930 / 4663
+30     rib_left_11                         0.3196       0.1927       0.9375       4256      
+       └─ Samples (Train/Val/Test): 44403 / 2211 / 4256
+31     weighted avg                        0.3126       0.2888       0.6549       438772    
+       └─ Samples (Train/Val/Test): 0 / 0 / 438772
+32     femur_left                          0.3101       0.1835       0.9996       4588      
+       └─ Samples (Train/Val/Test): 38217 / 1632 / 4588
+33     kidney_left                         0.3045       0.2461       0.3993       3979      
+       └─ Samples (Train/Val/Test): 37932 / 1686 / 3979
+34     spleen                              0.3044       0.1819       0.9315       4100      
+       └─ Samples (Train/Val/Test): 40427 / 2106 / 4100
+35     femur_right                         0.2927       0.1714       1.0000       4287      
+       └─ Samples (Train/Val/Test): 36239 / 1558 / 4287
+36     kidney_right                        0.2896       0.2368       0.3728       3804      
+       └─ Samples (Train/Val/Test): 36731 / 1700 / 3804
+37     scapula_right                       0.2878       0.1693       0.9593       4106      
+       └─ Samples (Train/Val/Test): 62250 / 3817 / 4106
+38     pancreas                            0.2832       0.1846       0.6076       3132      
+       └─ Samples (Train/Val/Test): 31830 / 1465 / 3132
+39     scapula_left                        0.2729       0.1580       1.0000       3948      
+       └─ Samples (Train/Val/Test): 63726 / 3646 / 3948
+40     duodenum                            0.2669       0.1612       0.7749       3257      
+       └─ Samples (Train/Val/Test): 31475 / 1398 / 3257
+41     micro avg                           0.2624       0.1641       0.6549       438772    
+       └─ Samples (Train/Val/Test): 0 / 0 / 438772
+42     lung_upper_lobe_right               0.2576       0.1479       0.9976       3686      
+       └─ Samples (Train/Val/Test): 58366 / 3451 / 3686
+43     samples avg                         0.2485       0.1601       0.6601       438772    
+       └─ Samples (Train/Val/Test): 0 / 0 / 438772
+44     rib_left_5                          0.2459       0.1402       1.0000       3392      
+       └─ Samples (Train/Val/Test): 46153 / 2483 / 3392
+45     gluteus_minimus_right               0.2265       0.1277       1.0000       3193      
+       └─ Samples (Train/Val/Test): 28889 / 1388 / 3193
+46     rib_right_4                         0.2192       0.1243       0.9275       2842      
+       └─ Samples (Train/Val/Test): 38449 / 2110 / 2842
+47     trachea                             0.2171       0.1218       0.9973       2997      
+       └─ Samples (Train/Val/Test): 50089 / 2897 / 2997
+48     gluteus_minimus_left                0.2073       0.1157       1.0000       2879      
+       └─ Samples (Train/Val/Test): 25750 / 1217 / 2879
+49     rib_left_4                          0.2072       0.1156       1.0000       2890      
+       └─ Samples (Train/Val/Test): 41164 / 2223 / 2890
+50     rib_left_12                         0.2023       0.1143       0.8760       2387      
+       └─ Samples (Train/Val/Test): 22783 / 1137 / 2387
+51     rib_right_12                        0.2006       0.1140       0.8374       2398      
+       └─ Samples (Train/Val/Test): 23298 / 1181 / 2398
+52     macro avg                           0.1983       0.1575       0.6403       438772    
+       └─ Samples (Train/Val/Test): 0 / 0 / 438772
+53     vertebrae_L2                        0.1953       0.1459       0.2953       2032      
+       └─ Samples (Train/Val/Test): 19693 / 866 / 2032
+54     vertebrae_L1                        0.1886       0.1087       0.7135       2056      
+       └─ Samples (Train/Val/Test): 21456 / 1131 / 2056
+55     portal_vein_and_splenic_vein        0.1886       0.1046       0.9550       2242      
+       └─ Samples (Train/Val/Test): 23289 / 1199 / 2242
+56     rib_right_3                         0.1826       0.1010       0.9481       2369      
+       └─ Samples (Train/Val/Test): 33984 / 1921 / 2369
+57     rib_left_3                          0.1788       0.0983       0.9911       2352      
+       └─ Samples (Train/Val/Test): 35752 / 1963 / 2352
+58     vertebrae_T12                       0.1650       0.0900       0.9820       2005      
+       └─ Samples (Train/Val/Test): 22547 / 1258 / 2005
+59     humerus_left                        0.1579       0.0857       1.0000       2144      
+       └─ Samples (Train/Val/Test): 21221 / 1159 / 2144
+60     urinary_bladder                     0.1565       0.0849       1.0000       2119      
+       └─ Samples (Train/Val/Test): 17538 / 879 / 2119
+61     common_carotid_artery_left          0.1562       0.0857       0.8801       2286      
+       └─ Samples (Train/Val/Test): 35519 / 2054 / 2286
+62     rib_right_2                         0.1536       0.0835       0.9647       1984      
+       └─ Samples (Train/Val/Test): 29555 / 1706 / 1984
+63     rib_left_2                          0.1524       0.0828       0.9520       1981      
+       └─ Samples (Train/Val/Test): 30432 / 1707 / 1981
+64     superior_vena_cava                  0.1515       0.0819       1.0000       2049      
+       └─ Samples (Train/Val/Test): 32039 / 1913 / 2049
+65     vertebrae_T11                       0.1514       0.1010       0.3017       1909      
+       └─ Samples (Train/Val/Test): 22301 / 1248 / 1909
+66     humerus_right                       0.1473       0.0797       0.9695       1934      
+       └─ Samples (Train/Val/Test): 21452 / 1134 / 1934
+67     vertebrae_T7                        0.1445       0.0810       0.6732       1533      
+       └─ Samples (Train/Val/Test): 20536 / 1222 / 1533
+68     adrenal_gland_left                  0.1370       0.0742       0.8933       1509      
+       └─ Samples (Train/Val/Test): 15368 / 832 / 1509
+69     rib_right_1                         0.1298       0.0695       0.9702       1676      
+       └─ Samples (Train/Val/Test): 25443 / 1516 / 1676
+70     rib_left_1                          0.1283       0.0687       0.9706       1664      
+       └─ Samples (Train/Val/Test): 25595 / 1483 / 1664
+71     vertebrae_S1                        0.1276       0.0681       1.0000       1656      
+       └─ Samples (Train/Val/Test): 15651 / 684 / 1656
+72     clavicula_right                     0.1275       0.0681       0.9874       1670      
+       └─ Samples (Train/Val/Test): 25854 / 1579 / 1670
+73     clavicula_left                      0.1235       0.0658       1.0000       1638      
+       └─ Samples (Train/Val/Test): 25891 / 1580 / 1638
+74     adrenal_gland_right                 0.1196       0.0640       0.9108       1334      
+       └─ Samples (Train/Val/Test): 14437 / 764 / 1334
+75     gallbladder                         0.1123       0.0600       0.8751       1345      
+       └─ Samples (Train/Val/Test): 13548 / 737 / 1345
+76     common_carotid_artery_right         0.1003       0.0539       0.7263       1604      
+       └─ Samples (Train/Val/Test): 24164 / 1469 / 1604
+77     subclavian_artery_left              0.0998       0.0525       1.0000       1299      
+       └─ Samples (Train/Val/Test): 21156 / 1232 / 1299
+78     vertebrae_T6                        0.0941       0.0494       1.0000       1234      
+       └─ Samples (Train/Val/Test): 18700 / 1068 / 1234
+79     brachiocephalic_vein_left           0.0914       0.0481       0.9092       1179      
+       └─ Samples (Train/Val/Test): 19789 / 1126 / 1179
+80     vertebrae_T5                        0.0835       0.0436       1.0000       1089      
+       └─ Samples (Train/Val/Test): 17671 / 979 / 1089
+81     vertebrae_T2                        0.0822       0.0429       1.0000       1049      
+       └─ Samples (Train/Val/Test): 16843 / 1031 / 1049
+82     vertebrae_T3                        0.0812       0.0423       0.9854       1026      
+       └─ Samples (Train/Val/Test): 16816 / 993 / 1026
+83     vertebrae_T4                        0.0801       0.0417       1.0000       1011      
+       └─ Samples (Train/Val/Test): 16737 / 944 / 1011
+84     thyroid_gland                       0.0779       0.0406       1.0000       1014      
+       └─ Samples (Train/Val/Test): 16347 / 1006 / 1014
+85     subclavian_artery_right             0.0700       0.0363       1.0000       891       
+       └─ Samples (Train/Val/Test): 14844 / 911 / 891
+86     vertebrae_T1                        0.0694       0.0360       1.0000       899       
+       └─ Samples (Train/Val/Test): 14271 / 887 / 899
+87     brachiocephalic_trunk               0.0623       0.0322       0.9494       791       
+       └─ Samples (Train/Val/Test): 13144 / 718 / 791
+88     brachiocephalic_vein_right          0.0605       0.0315       0.7532       851       
+       └─ Samples (Train/Val/Test): 15329 / 910 / 851
+89     atrial_appendage_left               0.0579       0.0309       0.4565       598       
+       └─ Samples (Train/Val/Test): 9320 / 567 / 598
+90     vertebrae_C7                        0.0498       0.0255       1.0000       638       
+       └─ Samples (Train/Val/Test): 9731 / 642 / 638
+91     rib_right_5                         0.0424       0.0725       0.0300       3336      
+       └─ Samples (Train/Val/Test): 42851 / 2369 / 3336
+92     spinal_cord                         0.0377       0.7564       0.0193       16720     
+       └─ Samples (Train/Val/Test): 199209 / 10403 / 16720
+93     prostate                            0.0335       0.0200       0.1044       642       
+       └─ Samples (Train/Val/Test): 5769 / 289 / 642
+94     heart                               0.0303       0.0574       0.0206       4179      
+       └─ Samples (Train/Val/Test): 55655 / 3193 / 4179
+95     pulmonary_vein                      0.0233       0.0237       0.0229       1617      
+       └─ Samples (Train/Val/Test): 24487 / 1549 / 1617
+96     rib_left_6                          0.0232       0.0422       0.0160       4122      
+       └─ Samples (Train/Val/Test): 51653 / 2771 / 4122
+97     vertebrae_C6                        0.0204       0.0107       0.2088       388       
+       └─ Samples (Train/Val/Test): 5742 / 378 / 388
+98     kidney_cyst_left                    0.0155       0.0079       0.3648       159       
+       └─ Samples (Train/Val/Test): 899 / 0 / 159
+99     kidney_cyst_right                   0.0026       0.0013       0.0673       104       
+       └─ Samples (Train/Val/Test): 641 / 0 / 104
+100    inferior_vena_cava                  0.0009       1.0000       0.0005       8579      
+       └─ Samples (Train/Val/Test): 91203 / 4574 / 8579
+101    rib_left_7                          0.0007       0.0021       0.0004       4772      
+       └─ Samples (Train/Val/Test): 56642 / 3036 / 4772
+102    rib_right_7                         0.0004       0.0250       0.0002       4811      
+       └─ Samples (Train/Val/Test): 54602 / 2922 / 4811
+103    rib_left_8                          0.0000       0.0000       0.0000       5262      
+       └─ Samples (Train/Val/Test): 59157 / 3137 / 5262
+104    rib_right_8                         0.0000       0.0000       0.0000       5261      
+       └─ Samples (Train/Val/Test): 57655 / 3032 / 5261
+105    rib_left_9                          0.0000       0.0000       0.0000       5278      
+       └─ Samples (Train/Val/Test): 56409 / 2924 / 5278
+106    rib_right_9                         0.0000       0.0000       0.0000       5194      
+       └─ Samples (Train/Val/Test): 55257 / 2948 / 5194
+107    rib_left_10                         0.0000       0.0000       0.0000       5046      
+       └─ Samples (Train/Val/Test): 52947 / 2739 / 5046
+108    rib_right_10                        0.0000       0.0000       0.0000       5007      
+       └─ Samples (Train/Val/Test): 52650 / 2778 / 5007
+109    rib_right_6                         0.0000       0.0000       0.0000       4085      
+       └─ Samples (Train/Val/Test): 48381 / 2603 / 4085
+110    lung_middle_lobe_right              0.0000       0.0000       0.0000       3619      
+       └─ Samples (Train/Val/Test): 44411 / 2530 / 3619
+111    vertebrae_T10                       0.0000       0.0000       0.0000       1968      
+       └─ Samples (Train/Val/Test): 22729 / 1250 / 1968
+112    vertebrae_T9                        0.0000       0.0000       0.0000       1894      
+       └─ Samples (Train/Val/Test): 22722 / 1248 / 1894
+113    vertebrae_T8                        0.0000       0.0000       0.0000       1715      
+       └─ Samples (Train/Val/Test): 21613 / 1226 / 1715
+114    vertebrae_L3                        0.0000       0.0000       0.0000       1891      
+       └─ Samples (Train/Val/Test): 18041 / 750 / 1891
+115    vertebrae_L5                        0.0000       0.0000       0.0000       1797      
+       └─ Samples (Train/Val/Test): 16793 / 737 / 1797
+116    vertebrae_L4                        0.0000       0.0000       0.0000       1759      
+       └─ Samples (Train/Val/Test): 16516 / 688 / 1759
+117    vertebrae_C2                        0.0000       0.0000       0.0000       417       
+       └─ Samples (Train/Val/Test): 5202 / 257 / 417
+118    vertebrae_C5                        0.0000       0.0000       0.0000       280       
+       └─ Samples (Train/Val/Test): 4171 / 228 / 280
+119    vertebrae_C4                        0.0000       0.0000       0.0000       245       
+       └─ Samples (Train/Val/Test): 3620 / 165 / 245
+120    vertebrae_C3                        0.0000       0.0000       0.0000       233       
+       └─ Samples (Train/Val/Test): 3303 / 161 / 233
+121    vertebrae_C1                        0.0000       0.0000       0.0000       308       
+       └─ Samples (Train/Val/Test): 3158 / 166 / 308
+
+================================================================================
+
+OVERALL TEST METRICS:
+- Macro Avg F1-Score:    0.1983
+- Weighted Avg F1-Score: 0.3126

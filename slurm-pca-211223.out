@@ -1,0 +1,38 @@
+Loading environment...
+/var/spool/slurm/d/job211223/slurm_script: line 13: /vol/bitbucket/mz325/micromamba/etc/profile.d/mamba.sh: No such file or directory
+critical libmamba Shell not initialized
+
+'micromamba' is running as a subprocess and can't modify the parent shell.
+Thus you must initialize your shell before using activate and deactivate.
+
+To initialize the current bash shell, run:
+    $ eval "$(micromamba shell hook --shell bash)"
+and then activate or deactivate with:
+    $ micromamba activate
+To automatically initialize all future (bash) shells, run:
+    $ micromamba shell init --shell bash --root-prefix=~/.local/share/mamba
+If your shell was already initialized, reinitialize your shell with:
+    $ micromamba shell reinit --shell bash
+Otherwise, this may be an issue. In the meantime you can run commands. See:
+    $ micromamba run --help
+
+Supported shells are {bash, zsh, csh, posix, xonsh, cmd.exe, powershell, fish, nu}.
+Running PCA on test image...
+DINOv3 location set to: .
+🔹 Loading DINOv3 model...
+✅ DINOv3 model loaded.
+🔹 Loading foreground classifier from ./fg_classifier.pkl ...
+✅ Foreground classifier loaded.
+🔹 Loading image...
+🔹 Extracting DINOv3 patch features...
+✅ Features extracted.
+🔹 Running foreground classifier...
+✅ Foreground mask computed.
+🔹 Selecting foreground patches for PCA...
+Foreground patches used for PCA: torch.Size([299, 1024])
+🔹 Fitting PCA...
+✅ PCA fitted.
+🔹 Projecting all patches to PCA space...
+📁 PCA image saved to: pca_output_reproduction.png
+🎉 Done! PCA visualization complete.
+Done!

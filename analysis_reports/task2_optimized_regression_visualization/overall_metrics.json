@@ -1,0 +1,41 @@
+{
+  "overall": {
+    "accuracy": 0.3343538625845497,
+    "mse": 1.6605909576361695,
+    "mae": 0.9972944108223567,
+    "test_set_size": 14045
+  },
+  "per_class": {
+    "Superior": {
+      "precision": 0.3343538625845497,
+      "recall": 1.0,
+      "f1-score": 0.5011472173309856,
+      "support": 4696.0
+    },
+    "Middle": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4691.0
+    },
+    "Inferior": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4658.0
+    },
+    "accuracy": 0.3343538625845497,
+    "macro avg": {
+      "precision": 0.11145128752818323,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.16704907244366185,
+      "support": 14045.0
+    },
+    "weighted avg": {
+      "precision": 0.11179250542520792,
+      "recall": 0.3343538625845497,
+      "f1-score": 0.1675605078381138,
+      "support": 14045.0
+    }
+  }
+}

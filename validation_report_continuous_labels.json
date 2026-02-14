@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "total_cases_processed": 1228,
+    "total_slices_processed": 313508,
+    "total_cases_skipped": 0,
+    "total_slices_skipped": 0
+  },
+  "split_statistics": {
+    "train": {
+      "cases": 1082,
+      "slices": 274457,
+      "continuous_value_stats": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.5009838026225213,
+        "std": 0.287906857294257,
+        "median": 0.5021551724137931,
+        "q25": 0.2525,
+        "q75": 0.75
+      },
+      "category_distribution": {
+        "superior": 90610,
+        "middle": 92392,
+        "inferior": 91455
+      }
+    },
+    "val": {
+      "cases": 57,
+      "slices": 14045,
+      "continuous_value_stats": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.4986791124997,
+        "std": 0.2888822857537315,
+        "median": 0.5,
+        "q25": 0.24881516587677724,
+        "q75": 0.7488151658767772
+      },
+      "category_distribution": {
+        "superior": 4696,
+        "middle": 4691,
+        "inferior": 4658
+      }
+    },
+    "test": {
+      "cases": 89,
+      "slices": 25006,
+      "continuous_value_stats": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.5035789296437579,
+        "std": 0.2865041035077991,
+        "median": 0.5054548339746896,
+        "q25": 0.2574324505621294,
+        "q75": 0.7507941564647522
+      },
+      "category_distribution": {
+        "superior": 8103,
+        "middle": 8527,
+        "inferior": 8376
+      }
+    }
+  }
+}

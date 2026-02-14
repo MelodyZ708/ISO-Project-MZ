@@ -1,0 +1,113 @@
+Loading modules and environment...
+/var/spool/slurm/d/job211220/slurm_script: line 11: conda: command not found
+Starting foreground segmentation script...
+Matplotlib is building the font cache; this may take a moment.
+DINOv3 location set to .
+🔹 Loading DINOv3 model...
+✅ DINOv3 model loaded.
+🔹 Downloading training images & labels...
+✅ Loaded 9 images and labels.
+Showing image / mask at index 0 (for sanity check)...
+🔹 Visualizing first mask before/after quantization...
+Using last layer index from 24 layers of dinov3_vitl16.
+🔹 Extracting patch features & labels for all images...
+Processing images:   0%|          | 0/9 [00:00<?, ?it/s]Processing images:  11%|█         | 1/9 [00:12<01:42, 12.76s/it]Processing images:  22%|██▏       | 2/9 [00:13<00:38,  5.56s/it]Processing images:  33%|███▎      | 3/9 [00:13<00:20,  3.34s/it]Processing images:  44%|████▍     | 4/9 [00:14<00:11,  2.29s/it]Processing images:  56%|█████▌    | 5/9 [00:15<00:06,  1.72s/it]Processing images:  67%|██████▋   | 6/9 [00:16<00:04,  1.37s/it]Processing images:  78%|███████▊  | 7/9 [00:16<00:02,  1.09s/it]Processing images:  89%|████████▉ | 8/9 [00:17<00:00,  1.04it/s]Processing images: 100%|██████████| 9/9 [00:17<00:00,  1.14it/s]Processing images: 100%|██████████| 9/9 [00:17<00:00,  1.99s/it]
+[Parallel(n_jobs=1)]: Done   1 out of   1 | elapsed:    0.4s finished
+Design matrix of size :  torch.Size([23604, 1024])
+Label matrix of size :  torch.Size([23604])
+🔹 Training logistic regression (leave-one-image-out)...
+
+Validation using image_01.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_02.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_03.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_04.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_05.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_06.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_07.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_08.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+
+Validation using image_09.jpg
+  training logistic regression with C=1.00e-07
+  training logistic regression with C=1.00e-06
+  training logistic regression with C=1.00e-05
+  training logistic regression with C=1.00e-04
+  training logistic regression with C=1.00e-03
+  training logistic regression with C=1.00e-02
+  training logistic regression with C=1.00e-01
+  training logistic regression with C=1.00e+00
+✅ Best C is 1.00e-01 with average AP = 0.9957
+🔹 Retraining final classifier with best C...
+✅ Final classifier trained.
+🔹 Running inference on test image...
+🎉 Foreground classifier saved to: ./fg_classifier.pkl

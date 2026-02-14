@@ -1,0 +1,25 @@
+This is a test
+Today is Mon 26 Jan 12:41:08 GMT 2026
+This is gpuvm36.doc.ic.ac.uk
+The current working directory is /vol/bitbucket/mz325/projects/dinov3-main
+Mon Jan 26 12:41:08 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A16                     Off |   00000000:00:10.0 Off |                    0 |
+|  0%   22C    P8             12W /   62W |       0MiB /  15356MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+ 12:41:08 up 1 day, 11:51,  0 user,  load average: 0.07, 0.12, 0.18

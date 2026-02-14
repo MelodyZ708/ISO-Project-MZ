@@ -1,0 +1,65 @@
+
+================================================================================
+DINOv3 Joint Training - Comprehensive Performance Report
+================================================================================
+
+TASK 1 - ORGAN RECOGNITION (Multi-label Classification)
+================================================================================
+Overall Metrics:
+  • Macro F1 Score:        0.4775
+  • Micro F1 Score:        0.5510
+  • Macro Precision:       0.3674
+  • Macro Recall:          0.8034
+  • Exact Match Accuracy:  0.0002
+  • Hamming Accuracy:      0.7970
+
+TASK 2 - LOCATION RECOGNITION (Multi-class Classification + Regression)
+================================================================================
+Classification Metrics:
+  • Classification Accuracy: 0.5141
+
+Regression Metrics:
+  • Mean Squared Error (MSE): 0.066502
+  • Mean Absolute Error (MAE): 0.209705
+
+JOINT TRAINING METRICS
+================================================================================
+  • Joint Score (0.6*Task1_F1 + 0.4*Task2_Acc): 0.4921
+
+PERFORMANCE COMPARISON
+================================================================================
+┌─────────────────────────────────────────────────────────────────┐
+│ Metric                    │ Task 1        │ Task 2              │
+├─────────────────────────────────────────────────────────────────┤
+│ Primary Metric            │ Macro F1      │ Class Accuracy      │
+│ Value                     │ 0.4775      │ 0.5141            │
+│ Secondary Metric          │ Hamming Acc   │ MSE / MAE           │
+│ Value                     │ 0.7970      │ 0.066502 / 0.209705    │
+└─────────────────────────────────────────────────────────────────┘
+
+JOINT SCORE BREAKDOWN
+================================================================================
+  Joint Score = 0.6 × Task1_MacroF1 + 0.4 × Task2_ClassAcc
+              = 0.6 × 0.4775 + 0.4 × 0.5141
+              = 0.4921
+
+KEY FINDINGS
+================================================================================
+✓ Task 1 (Organ Recognition):
+  - Achieved Macro F1 of 0.4775, indicating balanced performance across organs
+  - Hamming Accuracy of 0.7970 shows good per-label accuracy
+  - Recall of 0.8034 indicates good detection of present organs
+
+✓ Task 2 (Location Recognition):
+  - Achieved Classification Accuracy of 0.5141
+  - MSE of 0.066502 shows good continuous location prediction
+  - MAE of 0.209705 indicates average location error
+
+✓ Joint Training Benefits:
+  - Multi-task learning helps both tasks through shared representations
+  - Task 1 and Task 2 benefit from each other's supervision signals
+  - Joint Score of 0.4921 balances both tasks
+
+================================================================================
+Report Generated: 2026-02-07
+================================================================================

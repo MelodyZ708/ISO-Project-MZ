@@ -1,0 +1,157 @@
+============================================================================================================================================
+CLASSIFICATION REPORT - SORTED BY F1-SCORE (DESCENDING)
+============================================================================================================================================
+
+Rank   Class Name                     F1-Score     Precision    Recall       Train      Val        Test       Total     
+--------------------------------------------------------------------------------------------------------------------------------------------
+1      spinal_cord                    0.9858       0.9846       0.9871       199209     10403      16720      226332    
+2      aorta                          0.9652       0.9673       0.9632       141138     7575       11819      160532    
+3      brain                          0.9616       0.9609       0.9623       11855      710        1380       13945     
+4      gluteus_maximus_right          0.9600       0.9506       0.9696       60631      2835       6979       70445     
+5      gluteus_maximus_left           0.9584       0.9527       0.9642       60436      2795       6869       70100     
+6      femur_right                    0.9555       0.9563       0.9547       36239      1558       4287       42084     
+7      esophagus                      0.9541       0.9500       0.9583       97918      5776       6779       110473    
+8      femur_left                     0.9533       0.9547       0.9518       38217      1632       4588       44437     
+9      gluteus_medius_left            0.9508       0.9243       0.9790       42449      1930       4663       49042     
+10     gluteus_medius_right           0.9459       0.9205       0.9728       46039      2164       5117       53320     
+11     inferior_vena_cava             0.9380       0.9157       0.9614       91203      4574       8579       104356    
+12     sacrum                         0.9338       0.9227       0.9451       45003      2042       5028       52073     
+13     gluteus_minimus_right          0.9328       0.9061       0.9612       28889      1388       3193       33470     
+14     colon                          0.9320       0.9304       0.9335       111453     5301       11840      128594    
+15     trachea                        0.9231       0.8878       0.9613       50089      2897       2997       55983     
+16     gluteus_minimus_left           0.9206       0.8906       0.9528       25750      1217       2879       29846     
+17     heart                          0.9204       0.9267       0.9141       55655      3193       4179       63027     
+18     small_bowel                    0.9196       0.8979       0.9422       79905      3393       8413       91711     
+19     weighted avg                   0.9183       0.9048       0.9332       0          0          177214     177214    
+20     common_carotid_artery_left     0.9178       0.8673       0.9746       35519      2054       2286       39859     
+21     micro avg                      0.9174       0.9022       0.9332       0          0          177214     177214    
+22     clavicula_left                 0.9167       0.8794       0.9573       25891      1580       1638       29109     
+23     liver                          0.9141       0.8906       0.9388       70785      3525       6703       81013     
+24     samples avg                    0.9134       0.9063       0.9351       0          0          177214     177214    
+25     sternum                        0.9096       0.9183       0.9011       66234      3834       4640       74708     
+26     clavicula_right                0.9020       0.8410       0.9725       25854      1579       1670       29103     
+27     costal_cartilages              0.8998       0.8917       0.9082       107149     5853       8612       121614    
+28     spleen                         0.8931       0.9110       0.8759       40427      2106       4100       46633     
+29     humerus_left                   0.8760       0.8871       0.8652       21221      1159       2144       24524     
+30     common_carotid_artery_right    0.8691       0.8146       0.9314       24164      1469       1604       27237     
+31     kidney_left                    0.8621       0.8329       0.8934       37932      1686       3979       43597     
+32     stomach                        0.8598       0.8436       0.8767       46095      2341       4330       52766     
+33     humerus_right                  0.8421       0.8503       0.8340       21452      1134       1934       24520     
+34     kidney_right                   0.8360       0.7791       0.9019       36731      1700       3804       42235     
+35     duodenum                       0.8203       0.7791       0.8661       31475      1398       3257       36130     
+36     pancreas                       0.7914       0.7955       0.7874       31830      1465       3132       36427     
+37     portal_vein_and_splenic_vein   0.7872       0.7271       0.8582       23289      1199       2242       26730     
+38     adrenal_gland_right            0.7373       0.6510       0.8501       14437      764        1334       16535     
+39     adrenal_gland_left             0.7036       0.6569       0.7575       15368      832        1509       17709     
+40     prostate                       0.6959       0.7412       0.6558       5769       289        642        6700      
+41     gallbladder                    0.5608       0.5235       0.6037       13548      737        1345       15630     
+42     macro avg                      0.3231       0.3162       0.3312       0          0          177214     177214    
+43     heart_atrium_left              0.0000       0.0000       0.0000       0          0          0          0         
+44     heart_atrium_right             0.0000       0.0000       0.0000       0          0          0          0         
+45     heart_myocardium               0.0000       0.0000       0.0000       0          0          0          0         
+46     heart_ventricle_left           0.0000       0.0000       0.0000       0          0          0          0         
+47     heart_ventricle_right          0.0000       0.0000       0.0000       0          0          0          0         
+48     ileum                          0.0000       0.0000       0.0000       0          0          0          0         
+49     lung_left                      0.0000       0.0000       0.0000       0          0          0          0         
+50     lung_right                     0.0000       0.0000       0.0000       0          0          0          0         
+51     radius_left                    0.0000       0.0000       0.0000       0          0          0          0         
+52     radius_right                   0.0000       0.0000       0.0000       0          0          0          0         
+53     rectum                         0.0000       0.0000       0.0000       0          0          0          0         
+54     ribs_left                      0.0000       0.0000       0.0000       0          0          0          0         
+55     ribs_right                     0.0000       0.0000       0.0000       0          0          0          0         
+56     ulna_left                      0.0000       0.0000       0.0000       0          0          0          0         
+57     ulna_right                     0.0000       0.0000       0.0000       0          0          0          0         
+58     ureter_left                    0.0000       0.0000       0.0000       0          0          0          0         
+59     ureter_right                   0.0000       0.0000       0.0000       0          0          0          0         
+60     uterus                         0.0000       0.0000       0.0000       0          0          0          0         
+61     vertebra_L1                    0.0000       0.0000       0.0000       0          0          0          0         
+62     vertebra_L2                    0.0000       0.0000       0.0000       0          0          0          0         
+63     vertebra_L3                    0.0000       0.0000       0.0000       0          0          0          0         
+64     vertebra_L4                    0.0000       0.0000       0.0000       0          0          0          0         
+65     vertebra_L5                    0.0000       0.0000       0.0000       0          0          0          0         
+66     vertebra_S1                    0.0000       0.0000       0.0000       0          0          0          0         
+67     vertebra_T1                    0.0000       0.0000       0.0000       0          0          0          0         
+68     vertebra_T2                    0.0000       0.0000       0.0000       0          0          0          0         
+69     vertebra_T3                    0.0000       0.0000       0.0000       0          0          0          0         
+70     vertebra_T4                    0.0000       0.0000       0.0000       0          0          0          0         
+71     vertebra_T5                    0.0000       0.0000       0.0000       0          0          0          0         
+72     vertebra_T6                    0.0000       0.0000       0.0000       0          0          0          0         
+73     vertebra_T7                    0.0000       0.0000       0.0000       0          0          0          0         
+74     vertebra_T8                    0.0000       0.0000       0.0000       0          0          0          0         
+75     vertebra_T9                    0.0000       0.0000       0.0000       0          0          0          0         
+76     vertebra_T10                   0.0000       0.0000       0.0000       0          0          0          0         
+77     vertebra_T11                   0.0000       0.0000       0.0000       0          0          0          0         
+78     vertebra_T12                   0.0000       0.0000       0.0000       0          0          0          0         
+79     bladder                        0.0000       0.0000       0.0000       0          0          0          0         
+80     blood_vessel                   0.0000       0.0000       0.0000       0          0          0          0         
+81     bone                           0.0000       0.0000       0.0000       0          0          0          0         
+82     brain_ventricles               0.0000       0.0000       0.0000       0          0          0          0         
+83     cerebellum                     0.0000       0.0000       0.0000       0          0          0          0         
+84     cerebral_white_matter          0.0000       0.0000       0.0000       0          0          0          0         
+85     diaphragm                      0.0000       0.0000       0.0000       0          0          0          0         
+86     external_carotid_artery_left   0.0000       0.0000       0.0000       0          0          0          0         
+87     external_carotid_artery_right  0.0000       0.0000       0.0000       0          0          0          0         
+88     fallopian_tube_left            0.0000       0.0000       0.0000       0          0          0          0         
+89     fallopian_tube_right           0.0000       0.0000       0.0000       0          0          0          0         
+90     internal_carotid_artery_left   0.0000       0.0000       0.0000       0          0          0          0         
+91     internal_carotid_artery_right  0.0000       0.0000       0.0000       0          0          0          0         
+92     internal_jugular_vein_left     0.0000       0.0000       0.0000       0          0          0          0         
+93     internal_jugular_vein_right    0.0000       0.0000       0.0000       0          0          0          0         
+94     iliacus_left                   0.0000       0.0000       0.0000       0          0          0          0         
+95     iliacus_right                  0.0000       0.0000       0.0000       0          0          0          0         
+96     psoas_major_left               0.0000       0.0000       0.0000       0          0          0          0         
+97     psoas_major_right              0.0000       0.0000       0.0000       0          0          0          0         
+98     quadratus_lumborum_left        0.0000       0.0000       0.0000       0          0          0          0         
+99     quadratus_lumborum_right       0.0000       0.0000       0.0000       0          0          0          0         
+100    rectus_abdominis_left          0.0000       0.0000       0.0000       0          0          0          0         
+101    rectus_abdominis_right         0.0000       0.0000       0.0000       0          0          0          0         
+102    sartorius_left                 0.0000       0.0000       0.0000       0          0          0          0         
+103    sartorius_right                0.0000       0.0000       0.0000       0          0          0          0         
+104    semitendinosus_left            0.0000       0.0000       0.0000       0          0          0          0         
+105    semitendinosus_right           0.0000       0.0000       0.0000       0          0          0          0         
+106    sternocleidomastoid_left       0.0000       0.0000       0.0000       0          0          0          0         
+107    sternocleidomastoid_right      0.0000       0.0000       0.0000       0          0          0          0         
+108    subcutaneous_fat               0.0000       0.0000       0.0000       0          0          0          0         
+
+============================================================================================================================================
+SUMMARY STATISTICS
+============================================================================================================================================
+Total Classes: 108
+Average F1-Score: 0.3396
+Average Precision: 0.3325
+Average Recall: 0.3479
+
+Total Training Support: 1,917,248
+Total Validation Support: 98,087
+Total Test Support: 886,070
+Total Support (All Splits): 2,901,405
+
+============================================================================================================================================
+TOP 10 BEST PERFORMING CLASSES (by F1-Score)
+============================================================================================================================================
+ 1. spinal_cord                  F1: 0.9858 | Precision: 0.9846 | Recall: 0.9871 | Train:   199209 | Val:    10403 | Test:    16720
+ 2. aorta                        F1: 0.9652 | Precision: 0.9673 | Recall: 0.9632 | Train:   141138 | Val:     7575 | Test:    11819
+ 3. brain                        F1: 0.9616 | Precision: 0.9609 | Recall: 0.9623 | Train:    11855 | Val:      710 | Test:     1380
+ 4. gluteus_maximus_right        F1: 0.9600 | Precision: 0.9506 | Recall: 0.9696 | Train:    60631 | Val:     2835 | Test:     6979
+ 5. gluteus_maximus_left         F1: 0.9584 | Precision: 0.9527 | Recall: 0.9642 | Train:    60436 | Val:     2795 | Test:     6869
+ 6. femur_right                  F1: 0.9555 | Precision: 0.9563 | Recall: 0.9547 | Train:    36239 | Val:     1558 | Test:     4287
+ 7. esophagus                    F1: 0.9541 | Precision: 0.9500 | Recall: 0.9583 | Train:    97918 | Val:     5776 | Test:     6779
+ 8. femur_left                   F1: 0.9533 | Precision: 0.9547 | Recall: 0.9518 | Train:    38217 | Val:     1632 | Test:     4588
+ 9. gluteus_medius_left          F1: 0.9508 | Precision: 0.9243 | Recall: 0.9790 | Train:    42449 | Val:     1930 | Test:     4663
+10. gluteus_medius_right         F1: 0.9459 | Precision: 0.9205 | Recall: 0.9728 | Train:    46039 | Val:     2164 | Test:     5117
+
+============================================================================================================================================
+TOP 10 WORST PERFORMING CLASSES (by F1-Score)
+============================================================================================================================================
+ 1. quadratus_lumborum_right     F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 2. rectus_abdominis_left        F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 3. rectus_abdominis_right       F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 4. sartorius_left               F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 5. sartorius_right              F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 6. semitendinosus_left          F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 7. semitendinosus_right         F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 8. sternocleidomastoid_left     F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+ 9. sternocleidomastoid_right    F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+10. subcutaneous_fat             F1: 0.0000 | Precision: 0.0000 | Recall: 0.0000 | Train:        0 | Val:        0 | Test:        0
+
+============================================================================================================================================

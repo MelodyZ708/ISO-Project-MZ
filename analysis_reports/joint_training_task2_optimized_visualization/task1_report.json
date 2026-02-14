@@ -1,0 +1,728 @@
+{
+  "spinal_cord": {
+    "precision": 0.7784287752190748,
+    "recall": 0.9138157894736842,
+    "f1-score": 0.8407065037966326,
+    "support": 16720.0
+  },
+  "autochthon_right": {
+    "precision": 0.8074432805179765,
+    "recall": 0.9169107537808596,
+    "f1-score": 0.8587023456306332,
+    "support": 16729.0
+  },
+  "autochthon_left": {
+    "precision": 0.8065247180352061,
+    "recall": 0.9176110811296996,
+    "f1-score": 0.858489242938487,
+    "support": 16677.0
+  },
+  "aorta": {
+    "precision": 0.7680585449849333,
+    "recall": 0.7548015906591082,
+    "f1-score": 0.7613723649398311,
+    "support": 11819.0
+  },
+  "colon": {
+    "precision": 0.7089201877934272,
+    "recall": 0.9054898648648648,
+    "f1-score": 0.7952379186292327,
+    "support": 11840.0
+  },
+  "costal_cartilages": {
+    "precision": 0.628798305982001,
+    "recall": 0.6896191360891779,
+    "f1-score": 0.6578058370714959,
+    "support": 8612.0
+  },
+  "iliopsoas_right": {
+    "precision": 0.672360664523044,
+    "recall": 0.900825704541375,
+    "f1-score": 0.7700038358266207,
+    "support": 11142.0
+  },
+  "iliopsoas_left": {
+    "precision": 0.6646582312378657,
+    "recall": 0.8985428545569735,
+    "f1-score": 0.7641037481720927,
+    "support": 11049.0
+  },
+  "esophagus": {
+    "precision": 0.7335772228407825,
+    "recall": 0.6803363327924473,
+    "f1-score": 0.705954385427828,
+    "support": 6779.0
+  },
+  "lung_upper_lobe_left": {
+    "precision": 0.7449236449068636,
+    "recall": 0.6803065134099617,
+    "f1-score": 0.7111502723486062,
+    "support": 6525.0
+  },
+  "inferior_vena_cava": {
+    "precision": 0.6259569485724579,
+    "recall": 0.8101177293390838,
+    "f1-score": 0.7062290417640483,
+    "support": 8579.0
+  },
+  "lung_lower_lobe_left": {
+    "precision": 0.6111827956989248,
+    "recall": 0.6620593259822953,
+    "f1-score": 0.6356045922170867,
+    "support": 6439.0
+  },
+  "small_bowel": {
+    "precision": 0.5340393343419062,
+    "recall": 0.8811363366218947,
+    "f1-score": 0.6650219790078048,
+    "support": 8413.0
+  },
+  "lung_lower_lobe_right": {
+    "precision": 0.5382139983909895,
+    "recall": 0.6710130391173521,
+    "f1-score": 0.5973214285714286,
+    "support": 5982.0
+  },
+  "liver": {
+    "precision": 0.5020377917747314,
+    "recall": 0.8085931672385499,
+    "f1-score": 0.6194639693696783,
+    "support": 6703.0
+  },
+  "hip_left": {
+    "precision": 0.5066086268302334,
+    "recall": 0.8528980679546969,
+    "f1-score": 0.6356504468718968,
+    "support": 7505.0
+  },
+  "hip_right": {
+    "precision": 0.5058521725188392,
+    "recall": 0.8517818574514039,
+    "f1-score": 0.6347449954732924,
+    "support": 7408.0
+  },
+  "sternum": {
+    "precision": 0.641408969895556,
+    "recall": 0.675,
+    "f1-score": 0.6577759109524309,
+    "support": 4640.0
+  },
+  "scapula_left": {
+    "precision": 0.5000785792865001,
+    "recall": 0.8059777102330293,
+    "f1-score": 0.6172049267772282,
+    "support": 3948.0
+  },
+  "gluteus_maximus_right": {
+    "precision": 0.5240475780037924,
+    "recall": 0.8711849835219946,
+    "f1-score": 0.6544319466121307,
+    "support": 6979.0
+  },
+  "scapula_right": {
+    "precision": 0.5039056272915671,
+    "recall": 0.7698490014612762,
+    "f1-score": 0.6091145582426053,
+    "support": 4106.0
+  },
+  "gluteus_maximus_left": {
+    "precision": 0.5136236312706901,
+    "recall": 0.8809142524384918,
+    "f1-score": 0.6489008042895442,
+    "support": 6869.0
+  },
+  "rib_left_8": {
+    "precision": 0.43796482115452723,
+    "recall": 0.7050551121246674,
+    "f1-score": 0.5403043763198135,
+    "support": 5262.0
+  },
+  "rib_right_8": {
+    "precision": 0.43734108245550307,
+    "recall": 0.6865614902109866,
+    "f1-score": 0.5343195266272189,
+    "support": 5261.0
+  },
+  "lung_upper_lobe_right": {
+    "precision": 0.5420668459469843,
+    "recall": 0.7655995659251221,
+    "f1-score": 0.634727845254161,
+    "support": 3686.0
+  },
+  "rib_left_9": {
+    "precision": 0.42696507730565464,
+    "recall": 0.7482000757862827,
+    "f1-score": 0.543677290562401,
+    "support": 5278.0
+  },
+  "iliac_artery_right": {
+    "precision": 0.4287345075016308,
+    "recall": 0.8338090707262924,
+    "f1-score": 0.5662897145934302,
+    "support": 6306.0
+  },
+  "rib_left_7": {
+    "precision": 0.4470842332613391,
+    "recall": 0.6506705783738475,
+    "f1-score": 0.5299991465392165,
+    "support": 4772.0
+  },
+  "iliac_artery_left": {
+    "precision": 0.4166666666666667,
+    "recall": 0.8451727478204715,
+    "f1-score": 0.5581618509435974,
+    "support": 6194.0
+  },
+  "rib_right_9": {
+    "precision": 0.41822968081605794,
+    "recall": 0.7341162880246438,
+    "f1-score": 0.5328768080497519,
+    "support": 5194.0
+  },
+  "heart": {
+    "precision": 0.4780248642969708,
+    "recall": 0.6532663316582915,
+    "f1-score": 0.5520728008088979,
+    "support": 4179.0
+  },
+  "rib_right_7": {
+    "precision": 0.45068960403381286,
+    "recall": 0.63167740594471,
+    "f1-score": 0.5260515838670591,
+    "support": 4811.0
+  },
+  "rib_left_10": {
+    "precision": 0.40199536430514965,
+    "recall": 0.7905271502179945,
+    "f1-score": 0.5329681341438974,
+    "support": 5046.0
+  },
+  "rib_right_10": {
+    "precision": 0.392867997163408,
+    "recall": 0.774515678050729,
+    "f1-score": 0.5213066272348434,
+    "support": 5007.0
+  },
+  "iliac_vena_right": {
+    "precision": 0.4076839191343008,
+    "recall": 0.8354822073233625,
+    "f1-score": 0.5479760965159545,
+    "support": 5817.0
+  },
+  "iliac_vena_left": {
+    "precision": 0.40711660541262945,
+    "recall": 0.8351610692254969,
+    "f1-score": 0.5473944294699011,
+    "support": 5836.0
+  },
+  "rib_left_6": {
+    "precision": 0.4782046545991873,
+    "recall": 0.6280931586608443,
+    "f1-score": 0.542994966442953,
+    "support": 4122.0
+  },
+  "trachea": {
+    "precision": 0.4467817331895002,
+    "recall": 0.8291624958291625,
+    "f1-score": 0.5806753125365113,
+    "support": 2997.0
+  },
+  "rib_right_6": {
+    "precision": 0.48565891472868217,
+    "recall": 0.6134638922888617,
+    "f1-score": 0.5421308815575987,
+    "support": 4085.0
+  },
+  "gluteus_medius_right": {
+    "precision": 0.35838441514820724,
+    "recall": 0.8340824701973812,
+    "f1-score": 0.5013508751321508,
+    "support": 5117.0
+  },
+  "stomach": {
+    "precision": 0.3443851269083076,
+    "recall": 0.8491916859122401,
+    "f1-score": 0.4900379822749384,
+    "support": 4330.0
+  },
+  "sacrum": {
+    "precision": 0.36269474405067625,
+    "recall": 0.8426809864757359,
+    "f1-score": 0.5071214841412328,
+    "support": 5028.0
+  },
+  "rib_left_5": {
+    "precision": 0.49831800852209013,
+    "recall": 0.6550707547169812,
+    "f1-score": 0.5660425423512928,
+    "support": 3392.0
+  },
+  "rib_right_11": {
+    "precision": 0.3398566169347026,
+    "recall": 0.8160037217957664,
+    "f1-score": 0.47985773886875044,
+    "support": 4299.0
+  },
+  "rib_left_11": {
+    "precision": 0.34171539961013647,
+    "recall": 0.8237781954887218,
+    "f1-score": 0.4830531826949573,
+    "support": 4256.0
+  },
+  "lung_middle_lobe_right": {
+    "precision": 0.38986129458388374,
+    "recall": 0.6523901630284609,
+    "f1-score": 0.48806201550387596,
+    "support": 3619.0
+  },
+  "gluteus_medius_left": {
+    "precision": 0.3209765656895566,
+    "recall": 0.8430195153334763,
+    "f1-score": 0.4649319929036073,
+    "support": 4663.0
+  },
+  "rib_right_5": {
+    "precision": 0.4974828375286041,
+    "recall": 0.6516786570743405,
+    "f1-score": 0.5642356605242668,
+    "support": 3336.0
+  },
+  "spleen": {
+    "precision": 0.3240819409043708,
+    "recall": 0.8373170731707317,
+    "f1-score": 0.46729735248077314,
+    "support": 4100.0
+  },
+  "rib_left_4": {
+    "precision": 0.5207978594016055,
+    "recall": 0.7408304498269896,
+    "f1-score": 0.6116269104413655,
+    "support": 2890.0
+  },
+  "femur_left": {
+    "precision": 0.39255869478710703,
+    "recall": 0.8600697471665214,
+    "f1-score": 0.5390710382513662,
+    "support": 4588.0
+  },
+  "kidney_left": {
+    "precision": 0.3166920731707317,
+    "recall": 0.8353857753204322,
+    "f1-score": 0.45927461139896375,
+    "support": 3979.0
+  },
+  "rib_right_4": {
+    "precision": 0.5173670148166141,
+    "recall": 0.7494722026741731,
+    "f1-score": 0.6121569190975715,
+    "support": 2842.0
+  },
+  "kidney_right": {
+    "precision": 0.30219937160811194,
+    "recall": 0.8343848580441641,
+    "f1-score": 0.4436988886559027,
+    "support": 3804.0
+  },
+  "femur_right": {
+    "precision": 0.3839068825910931,
+    "recall": 0.8847679029624446,
+    "f1-score": 0.5354697536528552,
+    "support": 4287.0
+  },
+  "rib_left_3": {
+    "precision": 0.43109463584823376,
+    "recall": 0.8405612244897959,
+    "f1-score": 0.569904871720957,
+    "support": 2352.0
+  },
+  "common_carotid_artery_left": {
+    "precision": 0.2785931874826918,
+    "recall": 0.8801399825021873,
+    "f1-score": 0.4232225494320572,
+    "support": 2286.0
+  },
+  "rib_right_3": {
+    "precision": 0.4410596026490066,
+    "recall": 0.8433938370620515,
+    "f1-score": 0.5792143788954921,
+    "support": 2369.0
+  },
+  "pancreas": {
+    "precision": 0.2555870010734849,
+    "recall": 0.8362068965517241,
+    "f1-score": 0.39150908139621793,
+    "support": 3132.0
+  },
+  "duodenum": {
+    "precision": 0.2616487455197133,
+    "recall": 0.829290758366595,
+    "f1-score": 0.3977908689248895,
+    "support": 3257.0
+  },
+  "superior_vena_cava": {
+    "precision": 0.3776473590201582,
+    "recall": 0.7223035627135188,
+    "f1-score": 0.4959785522788204,
+    "support": 2049.0
+  },
+  "rib_left_2": {
+    "precision": 0.2954011413225915,
+    "recall": 0.8884401817264008,
+    "f1-score": 0.4433807784355712,
+    "support": 1981.0
+  },
+  "gluteus_minimus_right": {
+    "precision": 0.2525338637870607,
+    "recall": 0.8349514563106796,
+    "f1-score": 0.38778181818181817,
+    "support": 3193.0
+  },
+  "rib_right_2": {
+    "precision": 0.30327309921581996,
+    "recall": 0.8966733870967742,
+    "f1-score": 0.4532484076433121,
+    "support": 1984.0
+  },
+  "gluteus_minimus_left": {
+    "precision": 0.2234192037470726,
+    "recall": 0.8284126432789163,
+    "f1-score": 0.351925630810093,
+    "support": 2879.0
+  },
+  "clavicula_left": {
+    "precision": 0.20002665245202558,
+    "recall": 0.9163614163614163,
+    "f1-score": 0.3283745351126668,
+    "support": 1638.0
+  },
+  "clavicula_right": {
+    "precision": 0.2039045553145336,
+    "recall": 0.9005988023952096,
+    "f1-score": 0.33252266195003316,
+    "support": 1670.0
+  },
+  "rib_left_1": {
+    "precision": 0.21311706629055008,
+    "recall": 0.9080528846153846,
+    "f1-score": 0.34521361663239664,
+    "support": 1664.0
+  },
+  "rib_right_1": {
+    "precision": 0.22008608321377332,
+    "recall": 0.9152744630071599,
+    "f1-score": 0.35484617164006477,
+    "support": 1676.0
+  },
+  "pulmonary_vein": {
+    "precision": 0.22382225879448672,
+    "recall": 0.6728509585652442,
+    "f1-score": 0.3359061438715653,
+    "support": 1617.0
+  },
+  "common_carotid_artery_right": {
+    "precision": 0.18471090415211486,
+    "recall": 0.8902743142144638,
+    "f1-score": 0.30594536689876806,
+    "support": 1604.0
+  },
+  "rib_right_12": {
+    "precision": 0.19313959028108624,
+    "recall": 0.8452877397831526,
+    "f1-score": 0.31443418909485765,
+    "support": 2398.0
+  },
+  "portal_vein_and_splenic_vein": {
+    "precision": 0.18730283911671924,
+    "recall": 0.847457627118644,
+    "f1-score": 0.30679799773938315,
+    "support": 2242.0
+  },
+  "rib_left_12": {
+    "precision": 0.19183829138062547,
+    "recall": 0.8428990364474236,
+    "f1-score": 0.31254368932038834,
+    "support": 2387.0
+  },
+  "vertebrae_T10": {
+    "precision": 0.19390743995313414,
+    "recall": 0.6727642276422764,
+    "f1-score": 0.30104592996816737,
+    "support": 1968.0
+  },
+  "vertebrae_T9": {
+    "precision": 0.20178630499503805,
+    "recall": 0.6441393875395988,
+    "f1-score": 0.30730478589420657,
+    "support": 1894.0
+  },
+  "vertebrae_T12": {
+    "precision": 0.16361867704280156,
+    "recall": 0.8389027431421446,
+    "f1-score": 0.27382987382987384,
+    "support": 2005.0
+  },
+  "skull": {
+    "precision": 0.5303030303030303,
+    "recall": 0.9131803868645973,
+    "f1-score": 0.6709634771112213,
+    "support": 2223.0
+  },
+  "vertebrae_T11": {
+    "precision": 0.1641385555807109,
+    "recall": 0.7595599790466213,
+    "f1-score": 0.26994321884017497,
+    "support": 1909.0
+  },
+  "vertebrae_L1": {
+    "precision": 0.1695436507936508,
+    "recall": 0.8312256809338522,
+    "f1-score": 0.281641397495056,
+    "support": 2056.0
+  },
+  "vertebrae_T8": {
+    "precision": 0.1977165639724538,
+    "recall": 0.6361516034985423,
+    "f1-score": 0.3016728881515277,
+    "support": 1715.0
+  },
+  "humerus_left": {
+    "precision": 0.20092470277410832,
+    "recall": 0.7094216417910447,
+    "f1-score": 0.31315626930203827,
+    "support": 2144.0
+  },
+  "humerus_right": {
+    "precision": 0.18236472945891782,
+    "recall": 0.7057911065149949,
+    "f1-score": 0.28983968574158614,
+    "support": 1934.0
+  },
+  "subclavian_artery_left": {
+    "precision": 0.19946586546486397,
+    "recall": 0.9199384141647421,
+    "f1-score": 0.3278463648834019,
+    "support": 1299.0
+  },
+  "vertebrae_T7": {
+    "precision": 0.21958195819581958,
+    "recall": 0.6510110893672537,
+    "f1-score": 0.328397499177361,
+    "support": 1533.0
+  },
+  "vertebrae_L2": {
+    "precision": 0.1643252869014642,
+    "recall": 0.8174212598425197,
+    "f1-score": 0.27364085667215815,
+    "support": 2032.0
+  },
+  "brachiocephalic_vein_left": {
+    "precision": 0.24011167985109352,
+    "recall": 0.8753180661577609,
+    "f1-score": 0.3768486397662954,
+    "support": 1179.0
+  },
+  "vertebrae_T6": {
+    "precision": 0.23372859025032938,
+    "recall": 0.7188006482982172,
+    "f1-score": 0.35275402664545635,
+    "support": 1234.0
+  },
+  "vertebrae_L3": {
+    "precision": 0.149227965857869,
+    "recall": 0.8228450555261766,
+    "f1-score": 0.2526384153271635,
+    "support": 1891.0
+  },
+  "urinary_bladder": {
+    "precision": 0.1797359471894379,
+    "recall": 0.8480415290231241,
+    "f1-score": 0.2966080713047784,
+    "support": 2119.0
+  },
+  "vertebrae_T5": {
+    "precision": 0.23686405337781485,
+    "recall": 0.7823691460055097,
+    "f1-score": 0.36363636363636365,
+    "support": 1089.0
+  },
+  "vertebrae_L5": {
+    "precision": 0.12155084812006565,
+    "recall": 0.8653311074012242,
+    "f1-score": 0.2131596984235778,
+    "support": 1797.0
+  },
+  "vertebrae_L4": {
+    "precision": 0.13377591851582393,
+    "recall": 0.8362706083001705,
+    "f1-score": 0.2306546452371619,
+    "support": 1759.0
+  },
+  "vertebrae_T2": {
+    "precision": 0.13082246473249934,
+    "recall": 0.9370829361296473,
+    "f1-score": 0.2295924325586827,
+    "support": 1049.0
+  },
+  "vertebrae_T3": {
+    "precision": 0.1730804304213022,
+    "recall": 0.9249512670565302,
+    "f1-score": 0.2915962513442925,
+    "support": 1026.0
+  },
+  "vertebrae_T4": {
+    "precision": 0.22553516819571864,
+    "recall": 0.8753709198813057,
+    "f1-score": 0.3586626139817629,
+    "support": 1011.0
+  },
+  "thyroid_gland": {
+    "precision": 0.12468362861329425,
+    "recall": 0.9230769230769231,
+    "f1-score": 0.21969252435160191,
+    "support": 1014.0
+  },
+  "vertebrae_S1": {
+    "precision": 0.11514260031053362,
+    "recall": 0.8508454106280193,
+    "f1-score": 0.20283596055567552,
+    "support": 1656.0
+  },
+  "adrenal_gland_left": {
+    "precision": 0.12975550370295222,
+    "recall": 0.8475811795891319,
+    "f1-score": 0.22505718810487418,
+    "support": 1509.0
+  },
+  "brachiocephalic_vein_right": {
+    "precision": 0.16878767582049564,
+    "recall": 0.8883666274970623,
+    "f1-score": 0.28367729831144467,
+    "support": 851.0
+  },
+  "subclavian_artery_right": {
+    "precision": 0.12397420867526378,
+    "recall": 0.9494949494949495,
+    "f1-score": 0.21931302657161375,
+    "support": 891.0
+  },
+  "adrenal_gland_right": {
+    "precision": 0.11007351480230479,
+    "recall": 0.8305847076461769,
+    "f1-score": 0.1943859649122807,
+    "support": 1334.0
+  },
+  "vertebrae_T1": {
+    "precision": 0.10657448473780329,
+    "recall": 0.9087875417130145,
+    "f1-score": 0.19077641564506714,
+    "support": 899.0
+  },
+  "gallbladder": {
+    "precision": 0.1055668016194332,
+    "recall": 0.7754646840148699,
+    "f1-score": 0.18583518930957685,
+    "support": 1345.0
+  },
+  "brachiocephalic_trunk": {
+    "precision": 0.16847024102311856,
+    "recall": 0.865992414664981,
+    "f1-score": 0.2820671196211653,
+    "support": 791.0
+  },
+  "brain": {
+    "precision": 0.3973961562306262,
+    "recall": 0.9289855072463769,
+    "f1-score": 0.5566652192792011,
+    "support": 1380.0
+  },
+  "vertebrae_C7": {
+    "precision": 0.07818641212801797,
+    "recall": 0.8730407523510971,
+    "f1-score": 0.14351971141458386,
+    "support": 638.0
+  },
+  "atrial_appendage_left": {
+    "precision": 0.09552983889267075,
+    "recall": 0.7040133779264214,
+    "f1-score": 0.16823176823176822,
+    "support": 598.0
+  },
+  "prostate": {
+    "precision": 0.06103286384976526,
+    "recall": 0.8909657320872274,
+    "f1-score": 0.11424006391052527,
+    "support": 642.0
+  },
+  "vertebrae_C6": {
+    "precision": 0.059578207381370825,
+    "recall": 0.8737113402061856,
+    "f1-score": 0.11154985192497532,
+    "support": 388.0
+  },
+  "vertebrae_C2": {
+    "precision": 0.13177785080512652,
+    "recall": 0.9616306954436451,
+    "f1-score": 0.23179190751445086,
+    "support": 417.0
+  },
+  "vertebrae_C5": {
+    "precision": 0.06365795724465559,
+    "recall": 0.9571428571428572,
+    "f1-score": 0.11937639198218263,
+    "support": 280.0
+  },
+  "vertebrae_C4": {
+    "precision": 0.06959598938366264,
+    "recall": 0.963265306122449,
+    "f1-score": 0.12981298129812982,
+    "support": 245.0
+  },
+  "vertebrae_C3": {
+    "precision": 0.07445775331822596,
+    "recall": 0.9871244635193133,
+    "f1-score": 0.13847080072245635,
+    "support": 233.0
+  },
+  "vertebrae_C1": {
+    "precision": 0.08987341772151898,
+    "recall": 0.922077922077922,
+    "f1-score": 0.1637831603229527,
+    "support": 308.0
+  },
+  "kidney_cyst_left": {
+    "precision": 0.04578313253012048,
+    "recall": 0.2389937106918239,
+    "f1-score": 0.07684529828109202,
+    "support": 159.0
+  },
+  "kidney_cyst_right": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 104.0
+  },
+  "micro avg": {
+    "precision": 0.36848657595084855,
+    "recall": 0.810844812339894,
+    "f1-score": 0.5067030887046582,
+    "support": 438772.0
+  },
+  "macro avg": {
+    "precision": 0.3350958905944087,
+    "recall": 0.8028710226488341,
+    "f1-score": 0.4380009397633247,
+    "support": 438772.0
+  },
+  "weighted avg": {
+    "precision": 0.482179538166351,
+    "recall": 0.810844812339894,
+    "f1-score": 0.5785404048658951,
+    "support": 438772.0
+  },
+  "samples avg": {
+    "precision": 0.3707104129220376,
+    "recall": 0.8246105837356185,
+    "f1-score": 0.48668255571048413,
+    "support": 438772.0
+  }
+}
